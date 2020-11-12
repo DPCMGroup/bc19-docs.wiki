@@ -1,4 +1,3 @@
-
 ## Riunione 27/10/2020
 ### Ordine del giorno
 * Discussione su ogni capitolato per comprendere assieme il problema. L'obiettivo non deve essere quello di decidere già ora quale capitolato scegliere, nè tantomeno pensare al design ma di:

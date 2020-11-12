@@ -15,4 +15,3 @@
 - 5 novembre: incontro con i proponenti
 - 11 gennaio: consegna offerta al committente
 
-
